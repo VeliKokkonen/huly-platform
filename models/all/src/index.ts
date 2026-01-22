@@ -80,6 +80,7 @@ import { textEditorId, createModel as textEditorModel } from '@hcengineering/mod
 import { timeId, createModel as timeModel } from '@hcengineering/model-time'
 import tracker, { trackerId, createModel as trackerModel } from '@hcengineering/model-tracker'
 import { uploaderId, createModel as uploaderModel } from '@hcengineering/model-uploader'
+import { helloId, createModel as helloModel } from '@hcengineering/model-hello'
 import view, { viewId, createModel as viewModel } from '@hcengineering/model-view'
 import workbench, { workbenchId, createModel as workbenchModel } from '@hcengineering/model-workbench'
 
@@ -124,7 +125,7 @@ import {
   createModel as serverDocumentsModel
 } from '@hcengineering/model-server-controlled-documents'
 import survey, { surveyId, createModel as surveyModel } from '@hcengineering/model-survey'
-import { type Plugin } from '@hcengineering/platform'
+import { getEmbeddedLabel, type Plugin } from '@hcengineering/platform'
 
 interface ConfigurablePlugin extends Omit<Data<PluginConfiguration>, 'pluginId' | 'transactions'> {}
 
@@ -286,6 +287,17 @@ export default function buildModel (): Builder {
     [presentationModel, presentationId],
     [templatesModel, templatesId],
     [textEditorModel, textEditorId],
+    [
+      helloModel,
+      helloId,
+      {
+        label: getEmbeddedLabel('Hello World Plugin'),
+        description: getEmbeddedLabel('Example plugin that adds a Hello World application view.'),
+        enabled: true,
+        beta: true,
+        classFilter: defaultFilter
+      }
+    ],
     [uploaderModel, uploaderId],
     [recorderModel, recorderId],
     [mediaModel, mediaId],

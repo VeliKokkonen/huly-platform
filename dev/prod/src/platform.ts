@@ -81,6 +81,7 @@ import billingPlugin, { billingId } from '@hcengineering/billing'
 import { hulyMailId } from '@hcengineering/huly-mail'
 import { aiAssistantId } from '@hcengineering/ai-assistant'
 import { ratingId } from '@hcengineering/rating'
+import { helloId } from '@hcengineering/hello'
 
 import '@hcengineering/activity-assets'
 import '@hcengineering/analytics-collector-assets'
@@ -569,6 +570,7 @@ export async function configurePlatform() {
     workbenchId,
     async () => await import(/* webpackChunkName: "workbench" */ '@hcengineering/workbench-resources')
   )
+  addLocation(helloId, async () => await import(/* webpackChunkName: "hello" */ '@hcengineering/hello-resources'))
   addLocation(viewId, async () => await import(/* webpackChunkName: "view" */ '@hcengineering/view-resources'))
   addLocation(taskId, async () => await import(/* webpackChunkName: "task" */ '@hcengineering/task-resources'))
   addLocation(contactId, async () => await import(/* webpackChunkName: "contact" */ '@hcengineering/contact-resources'))

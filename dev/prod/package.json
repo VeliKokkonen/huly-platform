@@ -286,6 +286,8 @@
     "@hcengineering/ai-assistant": "workspace:^0.7.0",
     "@hcengineering/ai-assistant-assets": "workspace:^0.7.0",
     "@hcengineering/ai-assistant-resources": "workspace:^0.7.0",
+    "@hcengineering/hello": "workspace:^0.7.0",
+    "@hcengineering/hello-resources": "workspace:^0.7.0",
     "@hcengineering/inbox": "workspace:^0.7.0",
     "@hcengineering/inbox-assets": "workspace:^0.7.0",
     "@hcengineering/inbox-resources": "workspace:^0.7.0",

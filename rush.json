@@ -621,6 +621,21 @@
       "shouldPublish": true
     },
     {
+      "packageName": "@hcengineering/hello",
+      "projectFolder": "plugins/hello",
+      "shouldPublish": false
+    },
+    {
+      "packageName": "@hcengineering/hello-resources",
+      "projectFolder": "plugins/hello-resources",
+      "shouldPublish": false
+    },
+    {
+      "packageName": "@hcengineering/model-hello",
+      "projectFolder": "models/hello",
+      "shouldPublish": false
+    },
+    {
       "packageName": "@hcengineering/uploader",
       "projectFolder": "plugins/uploader",
       "shouldPublish": false
