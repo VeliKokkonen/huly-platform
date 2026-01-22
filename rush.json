@@ -2272,6 +2272,11 @@
       "shouldPublish": false
     },
     {
+      "packageName": "@hcengineering/pod-hello",
+      "projectFolder": "services/hello/pod-hello",
+      "shouldPublish": false
+    },
+    {
       "packageName": "@hcengineering/pod-export",
       "projectFolder": "services/export/pod-export",
       "shouldPublish": false

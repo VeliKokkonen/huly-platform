@@ -51,6 +51,12 @@ const useCache = process.env.USE_CACHE === 'true'
 const BundleAnalyzerPlugin = require('webpack-bundle-analyzer').BundleAnalyzerPlugin
 
 const devProxy = {
+  '/hello': {
+    target: 'http://huly.local:4011',
+    changeOrigin: true,
+    pathRewrite: { '^/hello': '' },
+    logLevel: 'debug'
+  },
   '/account': {
     target: 'http://huly.local:3000',
     changeOrigin: true,

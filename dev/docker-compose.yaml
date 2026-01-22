@@ -41,7 +41,7 @@ services:
       - 4040:4040
     restart: unless-stopped
   link-preview:
-    image: 'hardcoreeng/link-preview'
+    image: 'hardcoreeng/link-preview:s0.7.351'
     extra_hosts:
       - 'huly.local:host-gateway'
     container_name: link-preview
@@ -439,6 +439,16 @@ services:
       - BRANDING_PATH=/var/cfg/branding.json
       - STATS_URL=http://huly.local:4900
       - OTEL_EXPORTER_OTLP_ENDPOINT=http://jaeger:4318/v1/traces
+  hello:
+    # Local dev: use the locally built image tag (avoid pulling from Docker Hub)
+    image: hardcoreeng/hello
+    extra_hosts:
+      - 'huly.local:host-gateway'
+    ports:
+      - 4011:4011
+    environment:
+      - PORT=4011
+    restart: unless-stopped
   # aiBot:
   #   image: hardcoreeng/ai-bot:${HULY_TAG}
   #   ports:
